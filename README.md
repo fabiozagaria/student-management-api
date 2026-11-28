@@ -1,5 +1,11 @@
 # Student Management API
 
+## English overview
+
+A Spring Boot REST API for managing student records in MySQL. It demonstrates JdbcTemplate, parameterized SQL queries, request validation, and centralized HTTP error handling.
+
+[Endpoints](#endpoint) · [Local setup](#avvio)
+
 REST API per la gestione persistente di studenti, sviluppata con Spring Boot, JDBC Template e MySQL. Il progetto applica un'architettura a livelli, validazione dei payload e gestione centralizzata degli errori.
 
 ## Stato e ruolo
